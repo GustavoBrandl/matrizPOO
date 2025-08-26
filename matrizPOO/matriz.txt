@@ -1,0 +1,12 @@
+Soma: 45
+Media: 5.0
+Maior: 9
+Menor: 1
+Pares: 4
+Impares: 5
+Soma da principal: 15
+Soma da segundaria: 15
+
+1 2 3 
+4 5 6 
+7 8 9 

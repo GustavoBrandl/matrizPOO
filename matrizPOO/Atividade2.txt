@@ -1,0 +1,28 @@
+		Escova de dentes	Papel A4	Queijo Mussarela	Picanha/KG	Bala	
+
+Mercado Joia:		4.99R$	10.15R$	25.67R$	100.45R$	1.45R$	
+
+Mercado Sezinho:		5.19R$	12.55R$	24.56R$	89.45R$	2.0R$	
+
+Brasil Atacadista:		4.47R$	13.99R$	30.67R$	93.24R$	1.99R$	
+
+Catarinão:		5.67R$	8.9R$	28.56R$	99.99R$	1.15R$	
+
+Mercado Medeiros:		9.99R$	13.98R$	31.54R$	87.68R$	0.99R$	
+
+Media do/da Escova de dentes: 6,06R$
+
+Media do/da Papel A4: 11,91R$
+
+Media do/da Queijo Mussarela: 28,20R$
+
+Media do/da Picanha/KG: 94,16R$
+
+Media do/da Bala: 1,52R$
+Soma do preços dos produtos do Mercado Joia: 142,71R$
+Soma do preços dos produtos do Mercado Sezinho: 133,75R$
+Soma do preços dos produtos do Brasil Atacadista: 144,36R$
+Soma do preços dos produtos do Catarinão: 144,27R$
+Soma do preços dos produtos do Mercado Medeiros: 144,18R$
+
+Mercado mais barato: Brasil Atacadista
